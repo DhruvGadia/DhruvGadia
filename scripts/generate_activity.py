@@ -139,7 +139,7 @@ def render(values):
     # Align the calendar to Sunday-first weeks.
     offset = (START.weekday() + 1) % 7
     peak = max(values) or 1
-    palette = ["#252b34", "#394d60", "#59758c", "#83a5bd", "#c5dced"]
+    palette = ["#202e3b", "#284d6c", "#397db0", "#69baf2", "#b5e7ff"]
     tiles = []
     months = []
     seen_columns = set()
@@ -152,11 +152,11 @@ def render(values):
             f'<title>{day.isoformat()}: {count} contributions</title></rect>'
         )
         if (i == 0 or day.day == 1) and col not in seen_columns:
-            months.append(f'<text x="{x}" y="150" fill="#a7b6ca" font-size="10">{day.strftime("%b")}</text>')
+            months.append(f'<text x="{x}" y="150" fill="#9bc8eb" font-size="10">{day.strftime("%b")}</text>')
             seen_columns.add(col)
     stats = [(38, "Contributions", total), (372, "Current streak", current), (705, "Longest streak", longest)]
     labels = "".join(
-        f'<text x="{x}" y="79" font-size="15" fill="#a7b6ca">{label}</text>'
+        f'<text x="{x}" y="79" font-size="15" fill="#9bc8eb">{label}</text>'
         f'<text x="{x}" y="116" font-size="31" font-weight="700" fill="#f1f5f9">{value:,}'
         f'{" days" if label.endswith("streak") else ""}</text>'
         for x, label, value in stats
@@ -165,14 +165,14 @@ def render(values):
     description = escape(f"Public GitHub contribution calendar for {USER}, {START} to {TODAY}: {total} contributions, current streak {current} days, longest streak {longest} days.")
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="title desc">
 <title id="title">GitHub activity — last 365 days</title><desc id="desc">{description}</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset=".55" stop-color="#181c24"/><stop offset="1" stop-color="#0b0e14"/></linearGradient></defs>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d14"/><stop offset=".55" stop-color="#142536"/><stop offset="1" stop-color="#0a121d"/></linearGradient></defs>
 <style>@keyframes pulse{{0%,100%{{opacity:.4}}50%{{opacity:1}}}}.signal{{animation:pulse 4s ease-in-out infinite}}@media(prefers-reduced-motion:reduce){{.signal{{animation:none}}}}</style>
-<rect width="1000" height="310" rx="18" fill="url(#bg)"/><rect x=".5" y=".5" width="999" height="309" rx="18" stroke="#465164" fill="none"/>
-<g font-family="Inter,Arial,sans-serif"><text x="38" y="37" fill="#f1f5f9" font-size="22" font-weight="600">GitHub activity</text><text x="962" y="36" fill="#a7b6ca" font-size="13" text-anchor="end">Last 365 days · UTC</text>
-<path d="M38 52H962M352 68V120M685 68V120M38 130H962" stroke="#465164" stroke-opacity=".65"/>
+<rect width="1000" height="310" rx="18" fill="url(#bg)"/><rect x=".5" y=".5" width="999" height="309" rx="18" stroke="#355b7b" fill="none"/>
+<g font-family="Inter,Arial,sans-serif"><text x="38" y="37" fill="#f1f5f9" font-size="22" font-weight="600">GitHub activity</text><text x="962" y="36" fill="#9bc8eb" font-size="13" text-anchor="end">Last 365 days · UTC</text>
+<path d="M38 52H962M352 68V120M685 68V120M38 130H962" stroke="#355b7b" stroke-opacity=".65"/>
 {labels}{''.join(months)}{''.join(tiles)}
-<circle class="signal" cx="44" cy="281" r="4" fill="#a5c8e4"/><text x="56" y="285" font-size="12" fill="#a7b6ca">Data through {TODAY.isoformat()} UTC · public GitHub calendar</text>
-<text x="840" y="285" font-size="11" text-anchor="end" fill="#a7b6ca">Less</text>{legend}<text x="962" y="285" font-size="11" text-anchor="end" fill="#a7b6ca">More</text></g></svg>
+<circle class="signal" cx="44" cy="281" r="4" fill="#8cd5ff"/><text x="56" y="285" font-size="12" fill="#9bc8eb">Data through {TODAY.isoformat()} UTC · public GitHub calendar</text>
+<text x="840" y="285" font-size="11" text-anchor="end" fill="#9bc8eb">Less</text>{legend}<text x="962" y="285" font-size="11" text-anchor="end" fill="#9bc8eb">More</text></g></svg>
 '''
 
 
