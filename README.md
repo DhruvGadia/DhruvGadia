@@ -163,10 +163,9 @@ A mix of familiar tools and things I'm still exploring.
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=DhruvGadia&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub contribution streak statistics" />
+<img src="assets/activity-lunar-eclipse.svg" alt="GitHub activity: last 365 days of contributions and streaks" width="100%" />
 
-
-<sub>Third-party graphic; GitHub's native contribution graph is visible below the profile.</sub>
+<sub>Updated automatically from GitHub every six hours · Public contribution calendar · [Refresh workflow](https://github.com/DhruvGadia/DhruvGadia/actions/workflows/refresh-activity.yml)</sub>
 
 </div>
 
