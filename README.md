@@ -178,6 +178,8 @@ A mix of familiar tools and things I'm still exploring.
 
 Thanks for stopping by! If you have an interesting idea or just want to talk about tech or science, feel free to say hello.
 
+<a href="mailto:dhruvgadia123@gmail.com"><img src="assets/contact-lunar-eclipse.svg" alt="Let's connect — email dhruvgadia123@gmail.com" width="100%" /></a>
+
 [dhruvgadia123@gmail.com](mailto:dhruvgadia123@gmail.com) · [Explore my repositories](https://github.com/DhruvGadia?tab=repositories)
 
 </div>
