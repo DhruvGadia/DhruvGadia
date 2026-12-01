@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero-lunar-eclipse.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="100%" />
+<img src="assets/profile-hero-lunar-eclipse-bold.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=7E9CB8&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
 
