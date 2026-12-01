@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168" role="img" aria-labelledby="title desc">
+<title id="title">Let's connect</title>
+<desc id="desc">Animated Lunar Eclipse themed contact banner. Email dhruvgadia123@gmail.com. A gently orbiting signal surrounds a simple envelope illustration.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset=".55" stop-color="#181c24"/><stop offset="1" stop-color="#0b0e14"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#667e97" stop-opacity=".19"/><stop offset="1" stop-color="#667e97" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect width="1000" height="168" rx="18"/></clipPath>
+</defs>
+<style>
+@keyframes orbit {to{transform:rotate(360deg)}}
+@keyframes twinkle {0%,100%{opacity:.2}50%{opacity:.8}}
+@keyframes signal {0%,100%{stroke-opacity:.28}50%{stroke-opacity:.8}}
+@keyframes drift {0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.satellite{transform-origin:850px 84px;animation:orbit 14s linear infinite}
+.star{animation:twinkle 4s ease-in-out infinite}
+.signal{animation:signal 5s ease-in-out infinite}
+.envelope{animation:drift 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.satellite,.star,.signal,.envelope{animation:none!important}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1000" height="168" fill="url(#bg)"/>
+<circle cx="850" cy="84" r="178" fill="url(#bloom)"/>
+<path d="M675 0V168M730 0V168M785 0V168M840 0V168M895 0V168M950 0V168M675 42H1000M675 84H1000M675 126H1000" stroke="#a5c8e4" stroke-opacity=".045" fill="none"/>
+<rect x="42" y="33" width="28" height="3" rx="1.5" fill="#a5c8e4"/>
+<text x="42" y="77" fill="#f1f5f9" font-family="Inter,Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="-.6">Let's connect.</text>
+<text x="43" y="105" fill="#b6bfcd" font-family="Inter,Arial,sans-serif" font-size="15">Ideas, collaborations, or just a hello.</text>
+<text x="43" y="135" fill="#a5c8e4" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="500">dhruvgadia123@gmail.com</text>
+<circle cx="850" cy="84" r="62" fill="none" stroke="#66778c" stroke-opacity=".65"/>
+<circle class="signal" cx="850" cy="84" r="72" fill="none" stroke="#a5c8e4" stroke-width="1" stroke-dasharray="3 9"/>
+<g class="satellite"><circle cx="912" cy="84" r="4" fill="#d9e2eb"/><circle cx="912" cy="84" r="8" fill="none" stroke="#a5c8e4" stroke-opacity=".35"/></g>
+<g class="envelope" fill="none" stroke="#d9e2eb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<rect x="818" y="64" width="64" height="40" rx="5" fill="#181c24"/>
+<path d="M820 68L850 88L880 68M820 100L841 85M880 100L859 85"/>
+</g>
+<g fill="#e2ebf4"><circle class="star" cx="724" cy="39" r="1.5"/><circle class="star" cx="766" cy="132" r="1.4" style="animation-delay:-1.4s"/><circle class="star" cx="948" cy="35" r="1.8" style="animation-delay:-2.4s"/><circle class="star" cx="963" cy="125" r="1.2" style="animation-delay:-.7s"/><circle class="star" cx="793" cy="22" r="1" style="animation-delay:-3s"/></g>
+</g><rect x=".6" y=".6" width="998.8" height="166.8" rx="18" stroke="#465164" stroke-opacity=".55" fill="none"/>
+</svg>
