@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/profile-hero-lunar-eclipse-bold.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="100%" />
+<img src="assets/profile-hero-lunar-eclipse-ice.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=7E9CB8&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=64B5ED&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
 
 </div>
 
@@ -17,7 +17,7 @@ I'm also curious about biology and biotechnology, and how computing can help us 
 When I'm not coding, you'll probably find me at the gym, watching a film, listening to music or playing games. I also love CGI, history, space exploration and learning about living things.
 
 <div align="center">
-<img src="assets/curiosity-constellation-lunar-eclipse.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="85%" />
+<img src="assets/curiosity-constellation-lunar-eclipse-ice.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="85%" />
 </div>
 
 <details>
@@ -177,7 +177,7 @@ A mix of familiar tools and things I'm still exploring.
 
 Thanks for stopping by! If you have an interesting idea or just want to talk about tech or science, feel free to say hello.
 
-<a href="mailto:dhruvgadia123@gmail.com"><img src="assets/contact-lunar-eclipse.svg" alt="Let's connect — email dhruvgadia123@gmail.com" width="100%" /></a>
+<a href="mailto:dhruvgadia123@gmail.com"><img src="assets/contact-lunar-eclipse-ice.svg" alt="Let's connect — email dhruvgadia123@gmail.com" width="100%" /></a>
 
 [dhruvgadia123@gmail.com](mailto:dhruvgadia123@gmail.com) · [Explore my repositories](https://github.com/DhruvGadia?tab=repositories)
 
