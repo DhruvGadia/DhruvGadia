@@ -22,7 +22,7 @@ A few projects I've enjoyed working on. Feel free to explore!
 
 #### [GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
 
-<a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag.svg" alt="Animated graph retrieval and recorded hallucination rate comparison" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag-editorial.svg" alt="Research schematic with recorded hallucination rates and response times" width="100%" /></a>
 
 Can knowledge graphs help AI give more reliable answers? In this team research project, we recorded **0.33% vs 2.04% hallucinations**, with trade-offs in retrieval accuracy and speed.
 
@@ -33,7 +33,7 @@ Can knowledge graphs help AI give more reliable answers? In this team research p
 
 #### [SakuraDays](https://github.com/DhruvGadia/SakuraDays#readme)
 
-<a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays.svg" alt="Illustrated Japanese neighborhood and falling cherry blossoms; playable café errand" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays-editorial.svg" alt="Illustrated Japanese street with drifting sakura petals and HANA Café; not a screenshot" width="100%" /></a>
 
 A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborhood, meet Aoi and help out at a café.
 
@@ -48,7 +48,7 @@ A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborho
 
 #### [X-Tracer](https://github.com/DhruvGadia/shadow-intel#readme)
 
-<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-monochrome.svg" alt="Animated evidence ingestion, entity review and network graph" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-editorial.svg" alt="Monochrome evidence ledger and animated relationship schematic" width="100%" /></a>
 
 A team project for SIH 2026 that helps make sense of connected evidence. Explore relationships, review unusual patterns and trace findings back to their sources.
 
@@ -61,7 +61,7 @@ A team project for SIH 2026 that helps make sense of connected evidence. Explore
 
 #### [Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
 
-<a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave.svg" alt="Animated impact compass and personal planning interface" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave-editorial.svg" alt="Editorial Impact Compass with six project interest themes" width="100%" /></a>
 
 An interactive event website prototype where visitors can discover causes through an Impact Compass, plan actions and save their interests locally.
 
@@ -78,7 +78,7 @@ An interactive event website prototype where visitors can discover causes throug
 
 #### [Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
 
-<a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak.svg" alt="Animated illustrative weighted graph and Kruskal minimum spanning tree" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak-editorial.svg" alt="Synthetic weighted sample graph with animated Kruskal MST and nucleotide motif" width="100%" /></a>
 
 A little experiment at the intersection of biology and computer science. Explore pathogen networks, genomic distances and graph metrics through an animated Kruskal MST.
 
@@ -93,7 +93,7 @@ A little experiment at the intersection of biology and computer science. Explore
 
 #### [OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
 
-<a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech.svg" alt="Animated PC component selection and live total indicator" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech-editorial.svg" alt="Line illustration of a PC and example component cost list" width="100%" /></a>
 
 A multipage PC builder made for an e-commerce course. Pick your components and watch the total cost change as you build.
 
