@@ -58,7 +58,7 @@ Anime-inspired game in development: explore a Japanese neighborhood, meet Aoi an
 
 #### [🕵️ X-Tracer](https://github.com/DhruvGadia/shadow-intel)
 
-<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer.svg" alt="Animated evidence ingestion, entity review and network graph" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-monochrome.svg" alt="Animated evidence ingestion, entity review and network graph" width="100%" /></a>
 
 Collaborative SIH 2026 prototype: structured evidence uploads, entity resolution, graph visualization, explainable anomalies and provenance.
 
