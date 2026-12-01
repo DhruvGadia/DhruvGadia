@@ -6,9 +6,15 @@
 
 </div>
 
-I'm a second-year **Computer Engineering student at MPSTME, NMIMS**. I build graph-based AI systems, web apps, 3D environments and games while strengthening my CS foundations and exploring computing in biology and biotechnology.
+### Hey, I'm Dhruv! 👋
 
-## Selected projects
+I'm a second-year Computer Engineering student at MPSTME, NMIMS. I love learning by building things, whether that's an AI experiment, a website or a little world in a game engine.
+
+I'm also curious about biology and biotechnology, and how computing can help us understand them. I'm still learning, and that's part of the fun.
+
+## Things I've been building
+
+A few projects I've enjoyed working on. Feel free to explore!
 
 <table>
 <tr>
@@ -18,7 +24,7 @@ I'm a second-year **Computer Engineering student at MPSTME, NMIMS**. I build gra
 
 <a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag.svg" alt="Animated graph retrieval and recorded hallucination rate comparison" width="100%" /></a>
 
-Collaborative multimodal RAG research: **0.33% vs 2.04% hallucinations**, with retrieval accuracy and latency trade-offs.
+Can knowledge graphs help AI give more reliable answers? In this team research project, we recorded **0.33% vs 2.04% hallucinations**, with trade-offs in retrieval accuracy and speed.
 
 <sub>Python · Neo4j · ChromaDB · LLM evaluation</sub>
 
@@ -29,7 +35,9 @@ Collaborative multimodal RAG research: **0.33% vs 2.04% hallucinations**, with r
 
 <a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays.svg" alt="Illustrated Japanese neighborhood and falling cherry blossoms; playable café errand" width="100%" /></a>
 
-Anime-inspired game in development: explore a Japanese neighborhood, meet Aoi and complete a café errand. Custom environment pipeline; Windows build checks documented.
+A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborhood, meet Aoi and help out at a café.
+
+<sub>Custom environment pipeline; Windows build checks documented.</sub>
 
 <sub>Unreal Engine · Blender · UMG · Niagara</sub>
 
@@ -42,7 +50,9 @@ Anime-inspired game in development: explore a Japanese neighborhood, meet Aoi an
 
 <a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-monochrome.svg" alt="Animated evidence ingestion, entity review and network graph" width="100%" /></a>
 
-Collaborative SIH 2026 prototype: structured evidence uploads, entity resolution, graph visualization, explainable anomalies and provenance.
+A team project for SIH 2026 that helps make sense of connected evidence. Explore relationships, review unusual patterns and trace findings back to their sources.
+
+<sub>Prototype with structured uploads and entity resolution.</sub>
 
 <sub>React · Python · FastAPI · Docker</sub>
 
@@ -53,7 +63,9 @@ Collaborative SIH 2026 prototype: structured evidence uploads, entity resolution
 
 <a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave.svg" alt="Animated impact compass and personal planning interface" width="100%" /></a>
 
-Responsive event prototype with an Impact Compass, personal planning, local preferences and reduced-motion support. Demo-only registration.
+An interactive event website prototype where visitors can discover causes through an Impact Compass, plan actions and save their interests locally.
+
+<sub>Responsive, with reduced-motion support and demo-only registration.</sub>
 
 <sub>HTML · CSS · JavaScript · SVG</sub>
 
@@ -68,7 +80,9 @@ Responsive event prototype with an Impact Compass, personal planning, local pref
 
 <a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak.svg" alt="Animated illustrative weighted graph and Kruskal minimum spanning tree" width="100%" /></a>
 
-Educational pathogen-network visualizer: weighted genomic distances, animated Kruskal MST and graph metrics. Not a clinical tool.
+A little experiment at the intersection of biology and computer science. Explore pathogen networks, genomic distances and graph metrics through an animated Kruskal MST.
+
+<sub>Educational only; not a clinical tool.</sub>
 
 <sub>D3.js · JavaScript · SVG · Graph algorithms</sub>
 
@@ -81,7 +95,7 @@ Educational pathogen-network visualizer: weighted genomic distances, animated Kr
 
 <a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech.svg" alt="Animated PC component selection and live total indicator" width="100%" /></a>
 
-Multipage e-commerce coursework prototype with PC component selection and real-time cost calculation.
+A multipage PC builder made for an e-commerce course. Pick your components and watch the total cost change as you build.
 
 <sub>Next.js · TypeScript · Responsive UI</sub>
 
@@ -101,15 +115,19 @@ Multipage e-commerce coursework prototype with PC component selection and real-t
 
 </details>
 
-## Toolkit
+## What I work with
 
-<sub>Tools I've used or am learning.</sub>
+A mix of familiar tools and things I'm still exploring.
 
-**Programming** · Python, C, C++, JavaScript, TypeScript, R  
-**AI & data** · RAG, Neo4j, ChromaDB, NumPy, Pandas, MATLAB  
-**Web & systems** · React, Next.js, FastAPI, HTML5, CSS3, D3.js, Git, Docker  
-**Creative engineering** · Unreal Engine, Blender, Figma, SVG  
-**Exploring** · Bioinformatics, computational biology, data structures & algorithms
+**Writing code** — Python, C, C++, JavaScript, TypeScript, R
+
+**Exploring AI & data** — RAG, Neo4j, ChromaDB, NumPy, Pandas, MATLAB
+
+**Building for the web** — React, Next.js, FastAPI, HTML5, CSS3, D3.js, Git, Docker
+
+**Creating digital worlds** — Unreal Engine, Blender, Figma, SVG
+
+**Currently learning** — Bioinformatics, computational biology, data structures & algorithms
 
 <details>
 <summary><b>More tools and platforms</b></summary>
@@ -126,9 +144,9 @@ Multipage e-commerce coursework prototype with PC component selection and real-t
 
 </details>
 
-## Beyond engineering
+## A little beyond code
 
-Beyond code: gym, movies, music, games, CGI, history and space exploration. I'm especially drawn to biology and biotechnology, where scientific curiosity meets computing.
+When I'm not coding, you'll probably find me at the gym, watching a film, listening to music or playing games. I also love CGI, history, space exploration and learning about living things.
 
 <div align="center">
 <img src="assets/curiosity-constellation.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="85%" />
@@ -158,6 +176,8 @@ Gaming platforms and communities: PlayStation, Xbox, Riot Games, Steam, Epic Gam
 
 <sub>Always curious · Always learning · Always building</sub>
 
-[Email me](mailto:dhruvgadia123@gmail.com) · [All repositories](https://github.com/DhruvGadia?tab=repositories)
+Thanks for stopping by! If you have an interesting idea or just want to talk about tech or science, feel free to say hello.
+
+[Say hello](mailto:dhruvgadia123@gmail.com) · [Explore my repositories](https://github.com/DhruvGadia?tab=repositories)
 
 </div>
