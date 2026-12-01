@@ -130,20 +130,18 @@ Multipage e-commerce coursework prototype with PC component selection and real-t
 
 Beyond code: gym, movies, music, games, CGI, history and space exploration. I'm especially drawn to biology and biotechnology, where scientific curiosity meets computing.
 
-<details>
-<summary><b>Interests & gaming</b></summary>
-
-
 <div align="center">
 <img src="assets/curiosity-constellation.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="85%" />
 </div>
+
+<details>
+<summary><b>Interests & gaming</b></summary>
 
 Gaming platforms and communities: PlayStation, Xbox, Riot Games, Steam, Epic Games, Ubisoft, EA, Battle.net, itch.io, Square Enix.
 
 </details>
 
-<details>
-<summary><b>GitHub activity</b></summary>
+## GitHub activity
 
 <div align="center">
 
@@ -153,8 +151,6 @@ Gaming platforms and communities: PlayStation, Xbox, Riot Games, Steam, Epic Gam
 <sub>Third-party graphic; GitHub's native contribution graph is visible below the profile.</sub>
 
 </div>
-
-</details>
 
 ---
 
