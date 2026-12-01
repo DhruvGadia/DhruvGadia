@@ -18,13 +18,11 @@
 
 ## 👋 About me
 
-I'm a second-year Computer Engineering student at **MPSTME, NMIMS**, interested in the intersection of software engineering, AI and the natural sciences.
-
-I learn by building: from graph-based AI research and interactive web applications to 3D environments and games. I'm currently strengthening my computer science fundamentals while exploring how computing can help answer questions in biology and biotechnology.
+I'm a second-year Computer Engineering student at **MPSTME, NMIMS**, exploring software engineering, AI and the natural sciences. I learn by building graph-based AI systems, web apps, 3D environments and games while strengthening my CS foundations and exploring computing in biology and biotechnology.
 
 ## ✨ Selected projects
 
-A selection of research, software and creative engineering projects. Collaborative work and prototypes are labelled where applicable; results and limitations are documented in the individual repositories.
+Research, software and creative engineering · results and limitations in each repository.
 
 <table>
 <tr>
@@ -32,7 +30,9 @@ A selection of research, software and creative engineering projects. Collaborati
 
 #### [🧠 GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
 
-Collaborative research comparing multimodal graph retrieval with a vector-based RAG baseline. Recorded evaluation showed hallucination rates of 0.33% vs 2.04%, with a trade-off in retrieval accuracy and latency.
+<a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag.svg" alt="Animated graph retrieval and recorded hallucination rate comparison" width="100%" /></a>
+
+Collaborative multimodal RAG research: **0.33% vs 2.04% hallucinations**, with retrieval accuracy and latency trade-offs.
 
 **Python · Neo4j · ChromaDB · LLM evaluation**
 
@@ -43,7 +43,9 @@ Collaborative research comparing multimodal graph retrieval with a vector-based 
 
 #### [🌸 SakuraDays](https://github.com/DhruvGadia/SakuraDays)
 
-Anime-inspired slice-of-life game in development. Explore a Japanese neighborhood, converse with Aoi and complete a playable café errand. Includes a custom environment pipeline and documented Windows build checks.
+<a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays.svg" alt="Illustrated Japanese neighborhood and falling cherry blossoms; playable café errand" width="100%" /></a>
+
+Anime-inspired game in development: explore a Japanese neighborhood, meet Aoi and complete a café errand. Custom environment pipeline; Windows build checks documented.
 
 **Unreal Engine · Blender · UMG · Niagara**
 
@@ -56,7 +58,9 @@ Anime-inspired slice-of-life game in development. Explore a Japanese neighborhoo
 
 #### [🕵️ X-Tracer](https://github.com/DhruvGadia/shadow-intel)
 
-Collaborative Smart India Hackathon 2026 prototype for evidence review, entity resolution and network visualization. Supports structured uploads, explainable anomaly flags and evidence provenance.
+<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer.svg" alt="Animated evidence ingestion, entity review and network graph" width="100%" /></a>
+
+Collaborative SIH 2026 prototype: structured evidence uploads, entity resolution, graph visualization, explainable anomalies and provenance.
 
 **React · Python · FastAPI · Docker**
 
@@ -67,7 +71,9 @@ Collaborative Smart India Hackathon 2026 prototype for evidence review, entity r
 
 #### [🌊 Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
 
-Responsive event website prototype featuring an Impact Compass, personal planning, browser-local preferences and reduced-motion support. Registration is demo-only.
+<a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave.svg" alt="Animated impact compass and personal planning interface" width="100%" /></a>
+
+Responsive event prototype with an Impact Compass, personal planning, local preferences and reduced-motion support. Demo-only registration.
 
 **HTML · CSS · JavaScript · SVG**
 
@@ -80,7 +86,9 @@ Responsive event website prototype featuring an Impact Compass, personal plannin
 
 #### [🧬 Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
 
-Interactive graph-theory demonstration inspired by pathogen networks, with weighted genomic distances, animated Kruskal minimum spanning trees and graph metrics. Educational visualizer, not a clinical tool.
+<a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak.svg" alt="Animated illustrative weighted graph and Kruskal minimum spanning tree" width="100%" /></a>
+
+Educational pathogen-network visualizer: weighted genomic distances, animated Kruskal MST and graph metrics. Not a clinical tool.
 
 **D3.js · JavaScript · SVG · Graph algorithms**
 
@@ -91,7 +99,9 @@ Interactive graph-theory demonstration inspired by pathogen networks, with weigh
 
 #### [💻 OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator)
 
-Multipage e-commerce coursework prototype for assembling PC configurations and calculating component costs in real time.
+<a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech.svg" alt="Animated PC component selection and live total indicator" width="100%" /></a>
+
+Multipage e-commerce coursework prototype with PC component selection and real-time cost calculation.
 
 **Next.js · TypeScript · Responsive UI**
 
@@ -103,7 +113,7 @@ Multipage e-commerce coursework prototype for assembling PC configurations and c
 
 ## 🛠️ Technologies
 
-Tools I've used in projects or am actively learning, rather than a claim of expertise in every technology.
+Tools I've used or am learning.
 
 | Area | Tools & concepts |
 | --- | --- |
@@ -210,7 +220,7 @@ Tools I've used in projects or am actively learning, rather than a claim of expe
 <img src="assets/curiosity-constellation.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="100%" />
 </div>
 
-Outside coding, I enjoy working out, movies, music, games, CGI, history and learning about space exploration. Biology and biotechnology are especially interesting to me because they bring together scientific curiosity and computing.
+Beyond code: gym, movies, music, games, CGI, history and space exploration. I'm especially drawn to biology and biotechnology, where scientific curiosity meets computing.
 
 <details>
 <summary><b>Gaming favourites and communities</b></summary>
