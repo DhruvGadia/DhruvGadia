@@ -8,94 +8,115 @@
 
 <br>
 
-[![Portfolio Project](https://img.shields.io/badge/Explore-Social_Conclave-1675FF?style=for-the-badge&logo=githubpages&logoColor=white)](https://dhruvgadia.github.io/social-conclave-prototype/)
+[![GraphRAG Research](https://img.shields.io/badge/Explore-GraphRAG-1675FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhruvGadia/Graph-RAG)
+[![SakuraDays](https://img.shields.io/badge/Explore-SakuraDays-1675FF?style=for-the-badge&logo=unrealengine&logoColor=white)](https://github.com/DhruvGadia/SakuraDays)
 [![Projects](https://img.shields.io/badge/View-All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhruvGadia?tab=repositories)
 
 </div>
 
 ---
 
-### 👋 Hey, I'm Dhruv
+## 👋 About me
 
-I'm a **second-year Computer Engineering student at MPSTME (NMIMS)** with a growing interest in **software development, AI/ML, and building projects that solve real-world problems**. I enjoy exploring new technologies, experimenting with different ideas, and learning by building.
+I'm a second-year Computer Engineering student at **MPSTME, NMIMS**, interested in the intersection of software engineering, AI and the natural sciences.
 
-Right now, I'm strengthening my foundations in **Data Structures & Algorithms**, improving my **full-stack development** skills, and exploring **graph-based systems**. I'm also learning more about **biotechnology and bioinformatics**—a field I'm increasingly drawn to because it brings together computing, biology, and real-world scientific questions.
+I learn by building: from graph-based AI research and interactive web applications to 3D environments and games. I'm currently strengthening my computer science fundamentals while exploring how computing can help answer questions in biology and biotechnology.
 
-I believe in staying dedicated and making steady progress. My goal is simple: **learn as much as I can, build things that matter, and keep expanding my perspective**. I'm always interested in learning from others and collaborating on interesting projects.
+## ✨ Selected projects
 
-### 🚀 Currently exploring
-
-<div align="center">
-<img src="assets/curiosity-constellation.svg" alt="Animated constellation connecting AI and ML, full-stack development, graph systems, bioinformatics, CGI and games, and space" width="100%" />
-</div>
-
-`AI / ML` · `Bioinformatics & Biotechnology` · `Full-Stack Development` · `Data Structures & Algorithms` · `Graph-Based Systems`
-
-### 🌍 Beyond the code
-
-- 🏋️ **Gym & sports:** I love working out, staying active, and the discipline that comes with it.
-- 🎬 **Movies & music:** Two of my favourite ways to unwind, discover stories, and find inspiration.
-- 🎮 **CGI & games:** I'm fascinated by visual effects, imaginative digital worlds, and the creativity behind games.
-- 🪐 **Space & NASA:** I'm fascinated by the universe, space exploration, and NASA missions.
-- 🧬 **Biology, biotechnology & history:** I'm curious about how living systems work, I'm beginning to explore bioinformatics, and I enjoy learning how people and ideas have shaped the world.
-- 📚 **Always curious:** I want to gain as much knowledge as possible, even in fields far beyond engineering.
-
-### ✨ Featured projects
+A selection of research, software and creative engineering projects. Collaborative work and prototypes are labelled where applicable; results and limitations are documented in the individual repositories.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🌊 [Social Conclave — Time for Impact](https://github.com/DhruvGadia/social-conclave-prototype)
+#### [🧠 GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
 
-An interactive event-site prototype with an **Impact Compass**, saved interests, personal planning, and a distinctive blue visual system.
+Collaborative research comparing multimodal graph retrieval with a vector-based RAG baseline. Recorded evaluation showed hallucination rates of 0.33% vs 2.04%, with a trade-off in retrieval accuracy and latency.
 
-**`HTML` `CSS` `JavaScript` `SVG`**
+**Python · Neo4j · ChromaDB · LLM evaluation**
 
-[**↗ View live website**](https://dhruvgadia.github.io/social-conclave-prototype/)
+[Research repository](https://github.com/DhruvGadia/Graph-RAG)
 
 </td>
 <td width="50%" valign="top">
 
-#### 🕵️ [X-Tracer](https://github.com/DhruvGadia/shadow-intel)
+#### [🌸 SakuraDays](https://github.com/DhruvGadia/SakuraDays)
 
-An evidence-analysis workspace prototype for **Smart India Hackathon 2026**, combining a visual network explorer with data review and analysis tools.
+Anime-inspired slice-of-life game in development. Explore a Japanese neighborhood, converse with Aoi and complete a playable café errand. Includes a custom environment pipeline and documented Windows build checks.
 
-**`React` `Python` `FastAPI` `Graphs`**
+**Unreal Engine · Blender · UMG · Niagara**
 
-[**↗ Explore repository**](https://github.com/DhruvGadia/shadow-intel)
+[Screenshots & development progress](https://github.com/DhruvGadia/SakuraDays#readme)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 🧠 [GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
+#### [🕵️ X-Tracer](https://github.com/DhruvGadia/shadow-intel)
 
-A **collaborative research project** comparing graph-based retrieval with a traditional RAG baseline, including evaluation of grounding and answer quality.
+Collaborative Smart India Hackathon 2026 prototype for evidence review, entity resolution and network visualization. Supports structured uploads, explainable anomaly flags and evidence provenance.
 
-**`Python` `GraphRAG` `Neo4j` `Research`**
+**React · Python · FastAPI · Docker**
 
-[**↗ Explore research**](https://github.com/DhruvGadia/Graph-RAG)
+[Architecture & setup](https://github.com/DhruvGadia/shadow-intel#readme)
 
 </td>
 <td width="50%" valign="top">
 
-#### 🕸️ [Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
+#### [🌊 Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
 
-An interactive graph visualizer exploring pathogen networks, **Kruskal's minimum spanning tree**, and graph metrics.
+Responsive event website prototype featuring an Impact Compass, personal planning, browser-local preferences and reduced-motion support. Registration is demo-only.
 
-**`JavaScript` `D3.js` `SVG` `Graph Theory`**
+**HTML · CSS · JavaScript · SVG**
 
-[**↗ Open Interactive Website**](https://dhruvgadia.github.io/outbreak-evidence-navigator/) · [Source code](https://github.com/DhruvGadia/outbreak-evidence-navigator)
+[Live demo](https://dhruvgadia.github.io/social-conclave-prototype/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### [🧬 Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
+
+Interactive graph-theory demonstration inspired by pathogen networks, with weighted genomic distances, animated Kruskal minimum spanning trees and graph metrics. Educational visualizer, not a clinical tool.
+
+**D3.js · JavaScript · SVG · Graph algorithms**
+
+[Live demo](https://dhruvgadia.github.io/outbreak-evidence-navigator/)
+
+</td>
+<td width="50%" valign="top">
+
+#### [💻 OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator)
+
+Multipage e-commerce coursework prototype for assembling PC configurations and calculating component costs in real time.
+
+**Next.js · TypeScript · Responsive UI**
+
+[Source & setup](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
 
 </td>
 </tr>
 </table>
 
-### 🛠️ My toolkit
+## 🛠️ Technologies
 
-Tools, languages and platforms I've worked with or explored. I'm always adding to the list as I learn.
+Tools I've used in projects or am actively learning, rather than a claim of expertise in every technology.
+
+| Area | Tools & concepts |
+| --- | --- |
+| Programming | Python, C, C++, JavaScript, TypeScript, R |
+| AI & data | Retrieval-augmented generation, Neo4j, ChromaDB, NumPy, Pandas, MATLAB |
+| Web & systems | React, Next.js, FastAPI, HTML/CSS, D3.js, Git, Docker |
+| Creative engineering | Unreal Engine, Blender, Figma, SVG |
+| Exploring | Bioinformatics, computational biology, data structures & algorithms |
+
+<details>
+<summary><b>More tools and platforms I've explored</b></summary>
+
+<br>
 
 <div align="center">
 
@@ -172,7 +193,29 @@ Tools, languages and platforms I've worked with or explored. I'm always adding t
 
 </div>
 
-### 🎮 Gaming favourites
+</details>
+
+## 🔎 Additional projects
+
+| Project | What it explores |
+| --- | --- |
+| [YouTube Viral Video Analysis](https://github.com/DhruvGadia/youtube-viral-bayes-analysis) | Bayesian statistics and naïve Bayes classification on historical Indian trending data; R implementation with documented reproducibility limitations. |
+| [Speaker Identification in MATLAB](https://github.com/DhruvGadia/VOICE-RECOGNITION-SNS) | Speech-signal features and speaker identification. |
+| [T-Rex Game](https://github.com/DhruvGadia/trex-game--made-by-Dhruv-Gadia) | Early browser game built using JavaScript and p5.js. |
+| [Earlier coding experiments](https://github.com/DhruvGadia?tab=repositories) | Small games, physics simulations and classroom projects. |
+
+## 🌌 Beyond engineering
+
+<div align="center">
+<img src="assets/curiosity-constellation.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="100%" />
+</div>
+
+Outside coding, I enjoy working out, movies, music, games, CGI, history and learning about space exploration. Biology and biotechnology are especially interesting to me because they bring together scientific curiosity and computing.
+
+<details>
+<summary><b>Gaming favourites and communities</b></summary>
+
+<br>
 
 <div align="center">
 
@@ -203,31 +246,15 @@ Tools, languages and platforms I've worked with or explored. I'm always adding t
 
 **Also explored:** p5.js · Matter.js · SVG · Tailwind CSS · graph algorithms · Bioinformatics (learning)
 
-### 🔎 More things I've explored
-
-<details>
-<summary><b>Open my other projects</b></summary>
-
-<br>
-
-| Project | What it's about |
-| --- | --- |
-| [YouTube Viral Video Analysis](https://github.com/DhruvGadia/youtube-viral-bayes-analysis) | Bayesian analysis and naïve Bayes classification of historical Indian YouTube trending data, using R |
-| [Speaker Identification in MATLAB](https://github.com/DhruvGadia/VOICE-RECOGNITION-SNS) | Speech-signal features and speaker identification with rejection checks |
-| [T-Rex Game](https://github.com/DhruvGadia/trex-game--made-by-Dhruv-Gadia) | A small browser runner made with JavaScript and p5.js |
-| [Earlier coding experiments](https://github.com/DhruvGadia?tab=repositories) | Small games, physics simulations, and class projects |
-
 </details>
 
-### 📬 Get in touch
+## 📬 Get in touch
 
 Have a project idea or want to collaborate? Feel free to reach out.
 
 [![Email](https://img.shields.io/badge/Email-dhruvgadia123%40gmail.com-183153?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:dhruvgadia123@gmail.com)
 
-**Email:** [dhruvgadia123@gmail.com](mailto:dhruvgadia123@gmail.com)
-
-### 📈 GitHub activity
+## 📈 GitHub activity
 
 <div align="center">
 
@@ -243,10 +270,8 @@ Have a project idea or want to collaborate? Feel free to reach out.
 
 <div align="center">
 
-**Curious about the work behind the interface?**
+**Always curious · Always learning · Always building**
 
-[Explore all repositories](https://github.com/DhruvGadia?tab=repositories) · [See Social Conclave live](https://dhruvgadia.github.io/social-conclave-prototype/)
-
-<sub>Always curious · Always learning · Always building</sub>
+[Explore all repositories](https://github.com/DhruvGadia?tab=repositories) · [Social Conclave live](https://dhruvgadia.github.io/social-conclave-prototype/) · [Outbreak Navigator live](https://dhruvgadia.github.io/outbreak-evidence-navigator/)
 
 </div>
