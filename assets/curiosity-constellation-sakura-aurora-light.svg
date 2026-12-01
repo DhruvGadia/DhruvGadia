@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-labelledby="title desc">
+<title id="title">Curiosity is a constant — fields I'm exploring</title>
+<desc id="desc">A subtly animated constellation of nodes representing AI, software development, graph systems, bioinformatics, CGI and gaming, and space.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#25233a"/><stop offset=".5" stop-color="#49354f"/><stop offset="1" stop-color="#25233a"/></linearGradient>
+<linearGradient id="track" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffb6d7" stop-opacity=".04"/><stop offset=".5" stop-color="#c4b5fd" stop-opacity=".7"/><stop offset="1" stop-color="#99f6e4" stop-opacity=".04"/></linearGradient>
+</defs>
+<style>
+@keyframes shimmer{0%,100%{opacity:.38}50%{opacity:1}}
+@keyframes sweep{to{stroke-dashoffset:-65}}
+@keyframes twinkle{0%,100%{opacity:.18}50%{opacity:.75}}
+.node{animation:shimmer 4s ease-in-out infinite}
+.beam{stroke-dasharray:5 14;animation:sweep 4s linear infinite}
+.star{animation:twinkle 3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.node,.beam,.star{animation:none!important;opacity:1}}
+</style>
+<rect width="1000" height="116" rx="16" fill="url(#bg)"/>
+<circle class="star" cx="58" cy="12" r="1.7" fill="#fce7f3" style="animation-delay:0s"/>
+<circle class="star" cx="146" cy="36" r="1.2" fill="#fce7f3" style="animation-delay:0.4s"/>
+<circle class="star" cx="234" cy="60" r="1.7" fill="#fce7f3" style="animation-delay:0.8s"/>
+<circle class="star" cx="322" cy="12" r="1.2" fill="#fce7f3" style="animation-delay:1.2000000000000002s"/>
+<circle class="star" cx="410" cy="36" r="1.7" fill="#fce7f3" style="animation-delay:1.6s"/>
+<circle class="star" cx="498" cy="60" r="1.2" fill="#fce7f3" style="animation-delay:2s"/>
+<circle class="star" cx="586" cy="12" r="1.7" fill="#fce7f3" style="animation-delay:2.4000000000000004s"/>
+<circle class="star" cx="674" cy="36" r="1.2" fill="#fce7f3" style="animation-delay:2.8000000000000003s"/>
+<circle class="star" cx="762" cy="60" r="1.7" fill="#fce7f3" style="animation-delay:3.2s"/>
+<circle class="star" cx="850" cy="12" r="1.2" fill="#fce7f3" style="animation-delay:3.6s"/>
+<circle class="star" cx="938" cy="36" r="1.7" fill="#fce7f3" style="animation-delay:4s"/>
+<path d="M80 58H920" stroke="#90769e" stroke-width="2"/>
+<path class="beam" d="M80 58H920" stroke="url(#track)" stroke-width="4"/>
+<g class="node" style="animation-delay:0.00s"><circle cx="90" cy="58" r="14" fill="#45334e" stroke="#ffb6d7" stroke-width="2"/><circle cx="90" cy="58" r="5" fill="#ffb6d7"/><text x="90" y="99" text-anchor="middle" font-size="11" font-family="Arial,sans-serif" letter-spacing=".25" fill="#f4ebfc">AI / ML</text></g>
+<g class="node" style="animation-delay:0.62s"><circle cx="254" cy="58" r="14" fill="#45334e" stroke="#b8d9ff" stroke-width="2"/><circle cx="254" cy="58" r="5" fill="#b8d9ff"/><text x="254" y="99" text-anchor="middle" font-size="11" font-family="Arial,sans-serif" letter-spacing=".25" fill="#f4ebfc">Full stack</text></g>
+<g class="node" style="animation-delay:1.24s"><circle cx="418" cy="58" r="14" fill="#45334e" stroke="#c4b5fd" stroke-width="2"/><circle cx="418" cy="58" r="5" fill="#c4b5fd"/><text x="418" y="99" text-anchor="middle" font-size="11" font-family="Arial,sans-serif" letter-spacing=".25" fill="#f4ebfc">Graphs</text></g>
+<g class="node" style="animation-delay:1.86s"><circle cx="582" cy="58" r="14" fill="#45334e" stroke="#99f6e4" stroke-width="2"/><circle cx="582" cy="58" r="5" fill="#99f6e4"/><text x="582" y="99" text-anchor="middle" font-size="11" font-family="Arial,sans-serif" letter-spacing=".25" fill="#f4ebfc">Bioinformatics</text></g>
+<g class="node" style="animation-delay:2.48s"><circle cx="746" cy="58" r="14" fill="#45334e" stroke="#f5b4db" stroke-width="2"/><circle cx="746" cy="58" r="5" fill="#f5b4db"/><text x="746" y="99" text-anchor="middle" font-size="11" font-family="Arial,sans-serif" letter-spacing=".25" fill="#f4ebfc">CGI / Games</text></g>
+<g class="node" style="animation-delay:3.10s"><circle cx="910" cy="58" r="14" fill="#45334e" stroke="#ddd0ff" stroke-width="2"/><circle cx="910" cy="58" r="5" fill="#ddd0ff"/><text x="910" y="99" text-anchor="middle" font-size="11" font-family="Arial,sans-serif" letter-spacing=".25" fill="#f4ebfc">Space</text></g>
+</svg>
