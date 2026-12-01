@@ -1,0 +1,34 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/refresh-activity.yml'
+      - 'scripts/generate_activity.py'
+permissions:
+  contents: write
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Generate activity card from GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/generate_activity.py
+      - name: Publish changed activity card
+        run: |
+          git add assets/activity-lunar-eclipse.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile activity card'
+          git pull --rebase origin main
+          git push origin HEAD:main
