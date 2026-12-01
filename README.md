@@ -2,27 +2,12 @@
 
 <img src="assets/profile-hero.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="100%" />
 
-**Second-year Computer Engineering @ MPSTME, NMIMS · Exploring AI, bioinformatics & beyond.**
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
-
-<br>
-
-[![GraphRAG Research](https://img.shields.io/badge/Explore-GraphRAG-1675FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhruvGadia/Graph-RAG)
-[![SakuraDays](https://img.shields.io/badge/Explore-SakuraDays-1675FF?style=for-the-badge&logo=unrealengine&logoColor=white)](https://github.com/DhruvGadia/SakuraDays)
-[![Projects](https://img.shields.io/badge/View-All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DhruvGadia?tab=repositories)
 
 </div>
 
----
+I'm a second-year **Computer Engineering student at MPSTME, NMIMS**. I build graph-based AI systems, web apps, 3D environments and games while strengthening my CS foundations and exploring computing in biology and biotechnology.
 
-## 👋 About me
-
-I'm a second-year Computer Engineering student at **MPSTME, NMIMS**, exploring software engineering, AI and the natural sciences. I learn by building graph-based AI systems, web apps, 3D environments and games while strengthening my CS foundations and exploring computing in biology and biotechnology.
-
-## ✨ Selected projects
-
-Research, software and creative engineering · results and limitations in each repository.
+## Selected projects
 
 <table>
 <tr>
@@ -36,12 +21,10 @@ Collaborative multimodal RAG research: **0.33% vs 2.04% hallucinations**, with r
 
 **Python · Neo4j · ChromaDB · LLM evaluation**
 
-[Research repository](https://github.com/DhruvGadia/Graph-RAG)
-
 </td>
 <td width="50%" valign="top">
 
-#### [🌸 SakuraDays](https://github.com/DhruvGadia/SakuraDays)
+#### [🌸 SakuraDays](https://github.com/DhruvGadia/SakuraDays#readme)
 
 <a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays.svg" alt="Illustrated Japanese neighborhood and falling cherry blossoms; playable café errand" width="100%" /></a>
 
@@ -49,22 +32,18 @@ Anime-inspired game in development: explore a Japanese neighborhood, meet Aoi an
 
 **Unreal Engine · Blender · UMG · Niagara**
 
-[Screenshots & development progress](https://github.com/DhruvGadia/SakuraDays#readme)
-
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [🕵️ X-Tracer](https://github.com/DhruvGadia/shadow-intel)
+#### [🕵️ X-Tracer](https://github.com/DhruvGadia/shadow-intel#readme)
 
 <a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-monochrome.svg" alt="Animated evidence ingestion, entity review and network graph" width="100%" /></a>
 
 Collaborative SIH 2026 prototype: structured evidence uploads, entity resolution, graph visualization, explainable anomalies and provenance.
 
 **React · Python · FastAPI · Docker**
-
-[Architecture & setup](https://github.com/DhruvGadia/shadow-intel#readme)
 
 </td>
 <td width="50%" valign="top">
@@ -97,7 +76,7 @@ Educational pathogen-network visualizer: weighted genomic distances, animated Kr
 </td>
 <td width="50%" valign="top">
 
-#### [💻 OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator)
+#### [💻 OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
 
 <a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech.svg" alt="Animated PC component selection and live total indicator" width="100%" /></a>
 
@@ -105,15 +84,13 @@ Multipage e-commerce coursework prototype with PC component selection and real-t
 
 **Next.js · TypeScript · Responsive UI**
 
-[Source & setup](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
-
 </td>
 </tr>
 </table>
 
-## 🛠️ Technologies
+## Technologies
 
-Tools I've used or am learning.
+<sub>Tools I've used or am learning.</sub>
 
 | Area | Tools & concepts |
 | --- | --- |
@@ -205,7 +182,8 @@ Tools I've used or am learning.
 
 </details>
 
-## 🔎 Additional projects
+<details>
+<summary><b>Additional projects</b></summary>
 
 | Project | What it explores |
 | --- | --- |
@@ -214,18 +192,26 @@ Tools I've used or am learning.
 | [T-Rex Game](https://github.com/DhruvGadia/trex-game--made-by-Dhruv-Gadia) | Early browser game built using JavaScript and p5.js. |
 | [Earlier coding experiments](https://github.com/DhruvGadia?tab=repositories) | Small games, physics simulations and classroom projects. |
 
-## 🌌 Beyond engineering
+</details>
+
+## Beyond engineering
+
+Beyond code: gym, movies, music, games, CGI, history and space exploration. I'm especially drawn to biology and biotechnology, where scientific curiosity meets computing.
+
+<details>
+<summary><b>More about me, interests and gaming</b></summary>
+
+<br>
 
 <div align="center">
 <img src="assets/curiosity-constellation.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="100%" />
 </div>
 
-Beyond code: gym, movies, music, games, CGI, history and space exploration. I'm especially drawn to biology and biotechnology, where scientific curiosity meets computing.
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
+</div>
 
-<details>
-<summary><b>Gaming favourites and communities</b></summary>
-
-<br>
+**Gaming favourites and communities**
 
 <div align="center">
 
@@ -258,13 +244,8 @@ Beyond code: gym, movies, music, games, CGI, history and space exploration. I'm 
 
 </details>
 
-## 📬 Get in touch
-
-Have a project idea or want to collaborate? Feel free to reach out.
-
-[![Email](https://img.shields.io/badge/Email-dhruvgadia123%40gmail.com-183153?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:dhruvgadia123@gmail.com)
-
-## 📈 GitHub activity
+<details>
+<summary><b>GitHub activity</b></summary>
 
 <div align="center">
 
@@ -276,12 +257,14 @@ Have a project idea or want to collaborate? Feel free to reach out.
 
 </div>
 
+</details>
+
 ---
 
 <div align="center">
 
 **Always curious · Always learning · Always building**
 
-[Explore all repositories](https://github.com/DhruvGadia?tab=repositories) · [Social Conclave live](https://dhruvgadia.github.io/social-conclave-prototype/) · [Outbreak Navigator live](https://dhruvgadia.github.io/outbreak-evidence-navigator/)
+[Email me](mailto:dhruvgadia123@gmail.com) · [All repositories](https://github.com/DhruvGadia?tab=repositories)
 
 </div>
