@@ -2,6 +2,8 @@
 
 <img src="assets/profile-hero.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="100%" />
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
+
 </div>
 
 I'm a second-year **Computer Engineering student at MPSTME, NMIMS**. I build graph-based AI systems, web apps, 3D environments and games while strengthening my CS foundations and exploring computing in biology and biotechnology.
@@ -134,10 +136,6 @@ Beyond code: gym, movies, music, games, CGI, history and space exploration. I'm 
 
 <div align="center">
 <img src="assets/curiosity-constellation.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="85%" />
-</div>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
 </div>
 
 Gaming platforms and communities: PlayStation, Xbox, Riot Games, Steam, Epic Games, Ubisoft, EA, Battle.net, itch.io, Square Enix.
