@@ -31,11 +31,7 @@ Gaming platforms and communities: PlayStation, Xbox, Riot Games, Steam, Epic Gam
 
 A few projects I've enjoyed working on. Feel free to explore!
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### [GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
+### [GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
 
 <a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag-wide.svg" alt="Layered research-paper illustration with an animated knowledge graph" width="100%" /></a>
 
@@ -43,10 +39,9 @@ Can knowledge graphs help AI give more reliable answers? In this team research p
 
 <sub>Python · Neo4j · ChromaDB · LLM evaluation</sub>
 
-</td>
-<td width="50%" valign="top">
+---
 
-#### [SakuraDays](https://github.com/DhruvGadia/SakuraDays#readme)
+### [SakuraDays](https://github.com/DhruvGadia/SakuraDays#readme)
 
 <a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays-editorial.svg" alt="Illustrated Japanese street with drifting sakura petals and HANA Café; not a screenshot" width="100%" /></a>
 
@@ -56,12 +51,9 @@ A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborho
 
 <sub>Unreal Engine · Blender · UMG · Niagara</sub>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-#### [X-Tracer](https://github.com/DhruvGadia/shadow-intel#readme)
+### [X-Tracer](https://github.com/DhruvGadia/shadow-intel#readme)
 
 <a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-wide.svg" alt="Monochrome magnifying glass revealing an illustrated evidence network" width="100%" /></a>
 
@@ -71,10 +63,9 @@ A team project for SIH 2026 that helps make sense of connected evidence. Explore
 
 <sub>React · Python · FastAPI · Docker</sub>
 
-</td>
-<td width="50%" valign="top">
+---
 
-#### [Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
+### [Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
 
 <a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave-wide.svg" alt="Minimal blue illustration of gently moving overlapping speech bubbles" width="100%" /></a>
 
@@ -86,12 +77,9 @@ An interactive event website prototype where visitors can discover causes throug
 
 [Live demo](https://dhruvgadia.github.io/social-conclave-prototype/)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-#### [Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
+### [Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
 
 <a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak-wide.svg" alt="Illustrated petri dish, microbes and DNA with an animated synthetic network" width="100%" /></a>
 
@@ -103,20 +91,15 @@ A little experiment at the intersection of biology and computer science. Explore
 
 [Live demo](https://dhruvgadia.github.io/outbreak-evidence-navigator/)
 
-</td>
-<td width="50%" valign="top">
+---
 
-#### [OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
+### [OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
 
 <a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech-wide.svg" alt="Minimal isometric PC illustration with rotating cooling fans" width="100%" /></a>
 
 A multipage PC builder made for an e-commerce course. Pick your components and watch the total cost change as you build.
 
 <sub>Next.js · TypeScript · Responsive UI</sub>
-
-</td>
-</tr>
-</table>
 
 <sub>Results, setup instructions and limitations are documented in each repository.</sub>
 
