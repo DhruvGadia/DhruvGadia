@@ -37,7 +37,7 @@ A few projects I've enjoyed working on. Feel free to explore!
 
 #### [GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
 
-<a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag-minimal.svg" alt="Layered research-paper illustration with an animated knowledge graph" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag-wide.svg" alt="Layered research-paper illustration with an animated knowledge graph" width="100%" /></a>
 
 Can knowledge graphs help AI give more reliable answers? In this team research project, we recorded **0.33% vs 2.04% hallucinations**, with trade-offs in retrieval accuracy and speed.
 
@@ -63,7 +63,7 @@ A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborho
 
 #### [X-Tracer](https://github.com/DhruvGadia/shadow-intel#readme)
 
-<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-minimal.svg" alt="Monochrome magnifying glass revealing an illustrated evidence network" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-wide.svg" alt="Monochrome magnifying glass revealing an illustrated evidence network" width="100%" /></a>
 
 A team project for SIH 2026 that helps make sense of connected evidence. Explore relationships, review unusual patterns and trace findings back to their sources.
 
@@ -76,7 +76,7 @@ A team project for SIH 2026 that helps make sense of connected evidence. Explore
 
 #### [Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
 
-<a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave-minimal.svg" alt="Minimal blue illustration of gently moving overlapping speech bubbles" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave-wide.svg" alt="Minimal blue illustration of gently moving overlapping speech bubbles" width="100%" /></a>
 
 An interactive event website prototype where visitors can discover causes through an Impact Compass, plan actions and save their interests locally.
 
@@ -93,7 +93,7 @@ An interactive event website prototype where visitors can discover causes throug
 
 #### [Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
 
-<a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak-minimal.svg" alt="Illustrated petri dish, microbes and DNA with an animated synthetic network" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak-wide.svg" alt="Illustrated petri dish, microbes and DNA with an animated synthetic network" width="100%" /></a>
 
 A little experiment at the intersection of biology and computer science. Explore pathogen networks, genomic distances and graph metrics through an animated Kruskal MST.
 
@@ -108,7 +108,7 @@ A little experiment at the intersection of biology and computer science. Explore
 
 #### [OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
 
-<a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech-minimal.svg" alt="Minimal isometric PC illustration with rotating cooling fans" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech-wide.svg" alt="Minimal isometric PC illustration with rotating cooling fans" width="100%" /></a>
 
 A multipage PC builder made for an e-commerce course. Pick your components and watch the total cost change as you build.
 
