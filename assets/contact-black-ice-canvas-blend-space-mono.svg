@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168" role="img" aria-labelledby="title desc">
+<title id="title">Let's connect</title>
+<desc id="desc">Animated Lunar Eclipse themed contact banner. Email dhruvgadia123@gmail.com. A gently orbiting signal surrounds a simple envelope illustration.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".55" stop-color="#101216"/><stop offset="1" stop-color="#07090c"/></linearGradient>
+<radialGradient id="bloom"><stop stop-color="#218bd5" stop-opacity=".14"/><stop offset="1" stop-color="#218bd5" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect width="1000" height="168"/></clipPath>
+<linearGradient id="canvasFadeXGradient" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="1%" stop-color="white" stop-opacity=".5"/><stop offset="2%" stop-color="white"/><stop offset="98%" stop-color="white"/><stop offset="99%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="canvasFadeX" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="168" style="mask-type:alpha"><rect width="1000" height="168" fill="url(#canvasFadeXGradient)"/></mask><linearGradient id="canvasFadeYGradient" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="2%" stop-color="white" stop-opacity=".5"/><stop offset="4%" stop-color="white"/><stop offset="96%" stop-color="white"/><stop offset="98%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="canvasFadeY" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="168" style="mask-type:alpha"><rect width="1000" height="168" fill="url(#canvasFadeYGradient)"/></mask><linearGradient id="backgroundFadeXGradient" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="6%" stop-color="white" stop-opacity=".5"/><stop offset="12%" stop-color="white"/><stop offset="88%" stop-color="white"/><stop offset="94%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="backgroundFadeX" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="168" style="mask-type:alpha"><rect width="1000" height="168" fill="url(#backgroundFadeXGradient)"/></mask><linearGradient id="backgroundFadeYGradient" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="9%" stop-color="white" stop-opacity=".5"/><stop offset="18%" stop-color="white"/><stop offset="82%" stop-color="white"/><stop offset="91%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="backgroundFadeY" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="168" style="mask-type:alpha"><rect width="1000" height="168" fill="url(#backgroundFadeYGradient)"/></mask></defs>
+<style>
+@keyframes orbit {to{transform:rotate(360deg)}}
+@keyframes twinkle {0%,100%{opacity:.2}50%{opacity:.8}}
+@keyframes signal {0%,100%{stroke-opacity:.42}50%{stroke-opacity:.8}}
+@keyframes drift {0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.satellite{transform-origin:850px 84px;animation:orbit 14s linear infinite}
+.star{animation:twinkle 4s ease-in-out infinite}
+.signal{animation:signal 5s ease-in-out infinite}
+.envelope{animation:drift 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.satellite,.star,.signal,.envelope{animation:none!important}}
+</style><g mask="url(#canvasFadeX)"><g mask="url(#canvasFadeY)">
+<g clip-path="url(#clip)">
+<g mask="url(#backgroundFadeX)"><g mask="url(#backgroundFadeY)"><rect width="1000" height="168" fill="url(#bg)"/></g></g>
+<circle cx="850" cy="84" r="178" fill="url(#bloom)"/>
+<path d="M675 0V168M730 0V168M785 0V168M840 0V168M895 0V168M950 0V168M675 42H1000M675 84H1000M675 126H1000" stroke="#9ae4ff" stroke-opacity=".045" fill="none"/>
+<rect x="24" y="33" width="28" height="3" rx="1.5" fill="#9ae4ff"/>
+<text x="24" y="77" fill="#f1f5f9" font-family="Space Mono,Cascadia Mono,Consolas,Liberation Mono,monospace" font-size="35" font-weight="700" letter-spacing="-.6">Let's connect.</text>
+<text x="25" y="105" fill="#b7c5d0" font-family="Space Mono,Cascadia Mono,Consolas,Liberation Mono,monospace" font-size="15">Ideas, collaborations, or just a hello.</text>
+<text x="25" y="135" fill="#9ae4ff" font-family="Space Mono,Cascadia Mono,Consolas,Liberation Mono,monospace" font-size="19" font-weight="500">dhruvgadia123@gmail.com</text>
+<circle cx="850" cy="84" r="62" fill="none" stroke="#5db9e6" stroke-opacity=".65"/>
+<circle class="signal" cx="850" cy="84" r="72" fill="none" stroke="#9ae4ff" stroke-width="1" stroke-dasharray="3 9"/>
+<g class="satellite"><circle cx="912" cy="84" r="4" fill="#e0f6ff"/><circle cx="912" cy="84" r="8" fill="none" stroke="#9ae4ff" stroke-opacity=".35"/></g>
+<g class="envelope" fill="none" stroke="#e0f6ff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+<rect x="818" y="64" width="64" height="40" rx="5" fill="#101216"/>
+<path d="M820 68L850 88L880 68M820 100L841 85M880 100L859 85"/>
+</g>
+<g fill="#ecfaff"><circle class="star" cx="724" cy="39" r="1.5"/><circle class="star" cx="766" cy="132" r="1.4" style="animation-delay:-1.4s"/><circle class="star" cx="948" cy="35" r="1.8" style="animation-delay:-2.4s"/><circle class="star" cx="963" cy="125" r="1.2" style="animation-delay:-.7s"/><circle class="star" cx="793" cy="22" r="1" style="animation-delay:-3s"/></g>
+</g>
+</g></g></svg>
