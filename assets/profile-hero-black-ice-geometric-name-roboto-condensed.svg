@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="t desc">
+<title id="t">Dhruv Gadia — developer, AI and bioinformatics enthusiast</title>
+<desc id="desc">An animated black and high-contrast ice-blue banner with a gently rotating orbital ring, twinkling stars, occasional shooting stars and a stylized DNA double helix. The text introduces Dhruv Gadia and his interests in software, AI and bioinformatics.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050608"/><stop offset=".54" stop-color="#101216"/><stop offset="1" stop-color="#07090c"/></linearGradient>
+<radialGradient id="bloom"><stop offset="0" stop-color="#218bd5" stop-opacity=".19"/><stop offset="1" stop-color="#218bd5" stop-opacity="0"/></radialGradient>
+<linearGradient id="dna" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9ae4ff"/><stop offset=".5" stop-color="#91ccf2"/><stop offset="1" stop-color="#e0f6ff"/></linearGradient>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9ae4ff"/><stop offset="1" stop-color="#28495d"/></linearGradient>
+<clipPath id="clip"><rect width="1000" height="260"/></clipPath>
+<linearGradient id="canvasFadeXGradient" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="1%" stop-color="white" stop-opacity=".5"/><stop offset="2%" stop-color="white"/><stop offset="98%" stop-color="white"/><stop offset="99%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="canvasFadeX" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="260" style="mask-type:alpha"><rect width="1000" height="260" fill="url(#canvasFadeXGradient)"/></mask><linearGradient id="canvasFadeYGradient" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="2%" stop-color="white" stop-opacity=".5"/><stop offset="4%" stop-color="white"/><stop offset="96%" stop-color="white"/><stop offset="98%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="canvasFadeY" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="260" style="mask-type:alpha"><rect width="1000" height="260" fill="url(#canvasFadeYGradient)"/></mask><linearGradient id="backgroundFadeXGradient" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="6%" stop-color="white" stop-opacity=".5"/><stop offset="12%" stop-color="white"/><stop offset="88%" stop-color="white"/><stop offset="94%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="backgroundFadeX" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="260" style="mask-type:alpha"><rect width="1000" height="260" fill="url(#backgroundFadeXGradient)"/></mask><linearGradient id="backgroundFadeYGradient" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" stop-color="white" stop-opacity="0"/><stop offset="9%" stop-color="white" stop-opacity=".5"/><stop offset="18%" stop-color="white"/><stop offset="82%" stop-color="white"/><stop offset="91%" stop-color="white" stop-opacity=".5"/><stop offset="100%" stop-color="white" stop-opacity="0"/></linearGradient><mask id="backgroundFadeY" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1000" height="260" style="mask-type:alpha"><rect width="1000" height="260" fill="url(#backgroundFadeYGradient)"/></mask><linearGradient id="meteorTail" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="112" y2="-39"><stop offset="0" stop-color="#ecfaff" stop-opacity=".95"/><stop offset=".18" stop-color="#9ae4ff" stop-opacity=".78"/><stop offset=".55" stop-color="#60ccff" stop-opacity=".28"/><stop offset="1" stop-color="#218bd5" stop-opacity="0"/></linearGradient></defs>
+<style>
+@keyframes twinkle {0%,100%{opacity:.16;transform:scale(.75)}45%{opacity:.96;transform:scale(1.4)}}
+@keyframes spin {to{transform:rotate(360deg)}}
+@keyframes drift {0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes breathe {0%,100%{opacity:.65}50%{opacity:1}}
+@keyframes scan {to{stroke-dashoffset:-95}}
+.star{opacity:.35;animation:twinkle 3.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.orbit{transform-origin:827px 130px;animation:spin 21s linear infinite}
+.dna-move{animation:drift 5s ease-in-out infinite}
+.glow{animation:breathe 5s ease-in-out infinite}
+.trace{stroke-dasharray:7 15;animation:scan 8s linear infinite}
+@media(prefers-reduced-motion:reduce){.star,.orbit,.dna-move,.glow,.trace{animation:none!important;opacity:1}}
+
+@keyframes meteorFlight{0%,100%{opacity:0;transform:translate(0,0)}2%{opacity:.85}8%{opacity:.65}12%{opacity:0;transform:translate(-246px,86px)}13%,99%{opacity:0;transform:translate(-246px,86px)}}
+.meteor{opacity:0;animation:meteorFlight 13s linear infinite}.meteor-two{animation-duration:17s;animation-delay:-9s}.meteor-three{animation-duration:19s;animation-delay:-14s}
+@media(prefers-reduced-motion:reduce){.meteor{animation:none!important;display:none}}
+
+@keyframes fullStopPulse{0%,100%{fill:#7abde8;opacity:.75}50%{fill:#c5f3ff;opacity:1}}
+.name-full-stop{animation:fullStopPulse 3.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.name-full-stop{animation:none!important;opacity:1}}
+</style><g mask="url(#canvasFadeX)"><g mask="url(#canvasFadeY)">
+<g clip-path="url(#clip)">
+<g mask="url(#backgroundFadeX)"><g mask="url(#backgroundFadeY)"><rect width="1000" height="260" fill="url(#bg)"/></g></g>
+<circle class="glow" cx="824" cy="129" r="240" fill="url(#bloom)"/>
+<path d="M530 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M577 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M624 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M671 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M718 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M765 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M812 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M859 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M906 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M953 0V260" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M1000 0V260" stroke="#9ae4ff" stroke-opacity=".045"/><path d="M530 0H1000" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M530 52H1000" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M530 104H1000" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M530 156H1000" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M530 208H1000" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M530 260H1000" stroke="#9ae4ff" stroke-opacity=".045"/>
+<path d="M0 249 Q230 200 468 244 T1000 235" stroke="#4389ae" fill="none" stroke-width="1.2" opacity=".38"/>
+<path d="M12 25H988" stroke="#a0d8f7" opacity=".12"/>
+<circle class="star" cx="610" cy="46" r="1.5" fill="#ecfaff" style="animation-delay:0.5s"/>
+<circle class="star" cx="659" cy="110" r="1.1" fill="#ecfaff" style="animation-delay:1.7s"/>
+<circle class="star" cx="725" cy="52" r="1.9" fill="#ecfaff" style="animation-delay:2.4s"/>
+<circle class="star" cx="879" cy="34" r="1.8" fill="#ecfaff" style="animation-delay:1.1s"/>
+<circle class="star" cx="949" cy="81" r="1.3" fill="#ecfaff" style="animation-delay:3.2s"/>
+<circle class="star" cx="924" cy="192" r="2.1" fill="#ecfaff" style="animation-delay:0.2s"/>
+<circle class="star" cx="697" cy="211" r="1.4" fill="#ecfaff" style="animation-delay:2.4s"/>
+<circle class="star" cx="560" cy="189" r="1.3" fill="#ecfaff" style="animation-delay:1.2s"/>
+<circle class="star" cx="973" cy="231" r="1.4" fill="#ecfaff" style="animation-delay:2.2s"/>
+<circle class="star" cx="775" cy="244" r="1.5" fill="#ecfaff" style="animation-delay:0.8s"/>
+<circle class="star" cx="541" cy="45" r="1.2" fill="#ecfaff" style="animation-delay:3.5s"/>
+<g aria-hidden="true"><g transform="translate(945 42)" opacity="0.9"><g class="meteor "><g transform="scale(1)"><path d="M0 0L112 -39" stroke="url(#meteorTail)" stroke-width="3" stroke-linecap="round" fill="none" opacity=".25"/><path d="M0 0L112 -39" stroke="url(#meteorTail)" stroke-width="1.35" stroke-linecap="round" fill="none"/><circle r="1.8" fill="#ecfaff"/><circle r="4" fill="#9ae4ff" opacity=".15"/></g></g></g><g transform="translate(660 19)" opacity="0.7"><g class="meteor meteor-two"><g transform="scale(0.72)"><path d="M0 0L112 -39" stroke="url(#meteorTail)" stroke-width="3" stroke-linecap="round" fill="none" opacity=".25"/><path d="M0 0L112 -39" stroke="url(#meteorTail)" stroke-width="1.35" stroke-linecap="round" fill="none"/><circle r="1.8" fill="#ecfaff"/><circle r="4" fill="#9ae4ff" opacity=".15"/></g></g></g><g transform="translate(990 142)" opacity="0.78"><g class="meteor meteor-three"><g transform="scale(0.85)"><path d="M0 0L112 -39" stroke="url(#meteorTail)" stroke-width="3" stroke-linecap="round" fill="none" opacity=".25"/><path d="M0 0L112 -39" stroke="url(#meteorTail)" stroke-width="1.35" stroke-linecap="round" fill="none"/><circle r="1.8" fill="#ecfaff"/><circle r="4" fill="#9ae4ff" opacity=".15"/></g></g></g></g>
+<rect x="24" y="42" width="42" height="3" rx="1.5" fill="#9ae4ff"/>
+<g role="img" aria-label="DHRUV GADIA." data-typeface="Roboto Condensed Bold"><title>DHRUV GADIA.</title><path d="M26.7 121V62.7H42.1Q52.2 62.7 58.4 69.1Q64.6 75.6 64.6 87.4V96.4Q64.6 108.1 58.4 114.6Q52.2 121 42 121ZM38.5 72.5V111.2H42Q48.3 111.2 50.5 107.8Q52.8 104.3 52.8 96.4V87.3Q52.8 79.4 50.6 76Q48.4 72.6 42.4 72.5ZM101.9 121V96.1H84.5V121H72.7V62.7H84.5V86.3H101.9V62.7H113.6V121ZM149.2 121 140.4 99.7H134.6V121H122.8V62.7H141.6Q150.3 62.7 155.2 67.2Q160.1 71.7 160.1 80.3Q160.1 86.6 157.8 90.5Q155.6 94.4 151.6 96.5L161.9 120.4V121ZM134.6 72.5V89.9H141.2Q144.8 89.9 146.5 87.5Q148.3 85.2 148.3 81.3Q148.3 72.7 141.8 72.5ZM194 62.7H205.8V102.7Q205.8 112.8 200.4 117.3Q195 121.8 186.6 121.8Q178.1 121.8 172.8 117.3Q167.4 112.8 167.4 102.7V62.7H179.2V102.7Q179.2 108.4 181.1 110.2Q183 112 186.6 112Q190.3 112 192.1 110.2Q194 108.4 194 102.7ZM256.3 62.7 239.5 121H227.3L210.5 62.7H223.6L233.4 105L243.2 62.7ZM319.8 90.3V114.4Q317.9 116.4 313.4 119.1Q308.8 121.8 300.6 121.8Q290.9 121.8 285 115.7Q279.2 109.5 279.2 96.8V86.9Q279.2 74.2 284.8 68Q290.3 61.9 299.9 61.9Q309.8 61.9 314.4 66.8Q319.1 71.8 319.7 81.2H308.3Q307.8 75.8 306 73.7Q304.1 71.6 300.2 71.6Q295.6 71.6 293.3 75Q291.1 78.4 291 86.5V96.8Q291 105.1 293.5 108.6Q296.1 112 301.3 112Q304.4 112 305.8 111.2L308 109.9V99.2H299.7V90.3ZM324 121 342.2 62.7H353L371.3 121H358.8L355.7 109.1H339.6L336.5 121ZM342.2 99.3H353.1L347.6 78.4ZM376.5 121V62.7H391.9Q402.1 62.7 408.2 69.1Q414.4 75.6 414.4 87.4V96.4Q414.4 108.1 408.2 114.6Q402.1 121 391.8 121ZM388.3 72.5V111.2H391.8Q398.1 111.2 400.4 107.8Q402.6 104.3 402.6 96.4V87.3Q402.6 79.4 400.4 76Q398.2 72.6 392.2 72.5ZM434.8 62.7V121H423.1V62.7ZM440.6 121 458.8 62.7H469.6L487.9 121H475.4L472.3 109.1H456.2L453.1 121ZM458.8 99.3H469.7L464.2 78.4Z" fill="#f1f5f9" fill-rule="evenodd"/><path d="M493.5 115.2Q493.5 112.6 495.3 110.8Q497 109 500.1 109Q503.1 109 504.9 110.8Q506.7 112.6 506.7 115.2Q506.7 117.9 504.9 119.7Q503.1 121.4 500.1 121.4Q497 121.4 495.3 119.7Q493.5 117.9 493.5 115.2Z" class="name-full-stop" fill="#9ae4ff"/></g>
+<text x="25" y="158" font-family="Roboto Condensed,Arial Narrow,Liberation Sans Narrow,Arial,sans-serif" font-weight="400" font-size="17" letter-spacing=".25" fill="#c0eeff">Engineering · AI &amp; ML · Bioinformatics</text>
+<text x="25" y="194" font-family="Roboto Condensed,Arial Narrow,Liberation Sans Narrow,Arial,sans-serif" font-size="15" letter-spacing=".3" fill="#b7c5d0">Curious by nature · Building by choice</text>
+<g opacity=".55" transform="rotate(-19 827 130)">
+<ellipse cx="827" cy="130" rx="119" ry="77" fill="none" stroke="#5db9e6" stroke-width="1.2"/>
+<ellipse class="trace" cx="827" cy="130" rx="119" ry="77" fill="none" stroke="#9ae4ff" stroke-width="2.3" opacity=".67"/>
+</g>
+<g class="orbit"><circle cx="946" cy="130" r="5.2" fill="#c5f3ff"/><circle cx="946" cy="130" r="12" fill="none" stroke="#c5f3ff" opacity=".27"/></g>
+<g class="dna-move">
+<polyline points="827,36 833.5,40 839.4,44 844.2,48 847.5,52 848.9,56 848.4,60 846.1,64 842,68 836.5,72 830.3,76 823.7,80 817.5,84 812,88 807.9,92 805.6,96 805.1,100 806.5,104 809.8,108 814.6,112 820.5,116 827,120 833.5,124 839.4,128 844.2,132 847.5,136 848.9,140 848.4,144 846.1,148 842,152 836.5,156 830.3,160 823.7,164 817.5,168 812,172 807.9,176 805.6,180 805.1,184 806.5,188 809.8,192 814.6,196 820.5,200 827,204 833.5,208 839.4,212 844.2,216 847.5,220" stroke="url(#dna)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<polyline points="827,36 820.5,40 814.6,44 809.8,48 806.5,52 805.1,56 805.6,60 807.9,64 812,68 817.5,72 823.7,76 830.3,80 836.5,84 842,88 846.1,92 848.4,96 848.9,100 847.5,104 844.2,108 839.4,112 833.5,116 827,120 820.5,124 814.6,128 809.8,132 806.5,136 805.1,140 805.6,144 807.9,148 812,152 817.5,156 823.7,160 830.3,164 836.5,168 842,172 846.1,176 848.4,180 848.9,184 847.5,188 844.2,192 839.4,196 833.5,200 827,204 820.5,208 814.6,212 809.8,216 806.5,220" stroke="#91ccf2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<line x1="839.4" y1="44" x2="814.6" y2="44" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="849" y1="57" x2="805" y2="57" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="839.4" y1="70" x2="814.6" y2="70" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="819" y1="83" x2="835" y2="83" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="805.6" y1="96" x2="848.4" y2="96" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="810.9" y1="109" x2="843.1" y2="109" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="830.3" y1="122" x2="823.7" y2="122" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="846.8" y1="135" x2="807.2" y2="135" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="846.1" y1="148" x2="807.9" y2="148" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="828.6" y1="161" x2="825.4" y2="161" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="809.8" y1="174" x2="844.2" y2="174" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="806" y1="187" x2="848" y2="187" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="820.5" y1="200" x2="833.5" y2="200" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+<line x1="840.7" y1="213" x2="813.3" y2="213" stroke="#ddf5ff" stroke-opacity=".28" stroke-width="2"/>
+</g>
+<text x="825" y="251" font-family="Roboto Condensed,Arial Narrow,Liberation Sans Narrow,Arial,sans-serif" font-size="12" letter-spacing="1.3" text-anchor="middle" fill="#9ae4ff" opacity=".9">Code × Life</text>
+</g>
+</g></g></svg>
