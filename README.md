@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/profile-hero-black-ice.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="100%" />
+<img src="assets/profile-hero-black-ice-full-bleed.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="1000" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=70CFFF&center=true&vCenter=true&width=720&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=70CFFF&center=true&vCenter=true&width=1000&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" width="1000" />
 
 </div>
 
@@ -17,7 +17,7 @@ I'm also curious about biology and biotechnology, and how computing can help us 
 When I'm not coding, you'll probably find me at the gym, watching a film, listening to music or playing games. I also love CGI, history, space exploration and learning about living things.
 
 <div align="center">
-<img src="assets/curiosity-constellation-black-ice.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="85%" />
+<img src="assets/curiosity-constellation-black-ice-full-bleed.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="1000" />
 </div>
 
 <details>
@@ -33,7 +33,7 @@ A few projects I've enjoyed working on. Feel free to explore!
 
 ### [GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
 
-<a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag-wide.svg" alt="Layered research-paper illustration with an animated knowledge graph" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag-wide-full-bleed.svg" alt="Layered research-paper illustration with an animated knowledge graph" width="1000" /></a>
 
 Can knowledge graphs help AI give more reliable answers? In this team research project, we recorded **0.33% vs 2.04% hallucinations**, with trade-offs in retrieval accuracy and speed.
 
@@ -43,7 +43,7 @@ Can knowledge graphs help AI give more reliable answers? In this team research p
 
 ### [SakuraDays](https://github.com/DhruvGadia/SakuraDays#readme)
 
-<a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays-editorial.svg" alt="Illustrated Japanese street with drifting sakura petals and HANA Café; not a screenshot" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays-editorial-full-bleed.svg" alt="Illustrated Japanese street with drifting sakura petals and HANA Café; not a screenshot" width="1000" /></a>
 
 A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborhood, meet Aoi and help out at a café.
 
@@ -55,7 +55,7 @@ A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborho
 
 ### [X-Tracer](https://github.com/DhruvGadia/shadow-intel#readme)
 
-<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-wide.svg" alt="Monochrome magnifying glass revealing an illustrated evidence network" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/shadow-intel"><img src="assets/project-xtracer-wide-full-bleed.svg" alt="Monochrome magnifying glass revealing an illustrated evidence network" width="1000" /></a>
 
 A team project for SIH 2026 that helps make sense of connected evidence. Explore relationships, review unusual patterns and trace findings back to their sources.
 
@@ -67,7 +67,7 @@ A team project for SIH 2026 that helps make sense of connected evidence. Explore
 
 ### [Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
 
-<a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave-wide.svg" alt="Minimal blue illustration of gently moving overlapping speech bubbles" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave-wide-full-bleed.svg" alt="Minimal blue illustration of gently moving overlapping speech bubbles" width="1000" /></a>
 
 An interactive event website prototype where visitors can discover causes through an Impact Compass, plan actions and save their interests locally.
 
@@ -81,7 +81,7 @@ An interactive event website prototype where visitors can discover causes throug
 
 ### [Outbreak Evidence Navigator](https://github.com/DhruvGadia/outbreak-evidence-navigator)
 
-<a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak-wide.svg" alt="Illustrated petri dish, microbes and DNA with an animated synthetic network" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/outbreak-evidence-navigator"><img src="assets/project-outbreak-wide-full-bleed.svg" alt="Illustrated petri dish, microbes and DNA with an animated synthetic network" width="1000" /></a>
 
 A little experiment at the intersection of biology and computer science. Explore pathogen networks, genomic distances and graph metrics through an animated Kruskal MST.
 
@@ -95,7 +95,7 @@ A little experiment at the intersection of biology and computer science. Explore
 
 ### [OmegaTech Configurator](https://github.com/DhruvGadia/OmegaTech_configurator#readme)
 
-<a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech-wide.svg" alt="Minimal isometric PC illustration with rotating cooling fans" width="100%" /></a>
+<a href="https://github.com/DhruvGadia/OmegaTech_configurator"><img src="assets/project-omegatech-wide-full-bleed.svg" alt="Minimal isometric PC illustration with rotating cooling fans" width="1000" /></a>
 
 A multipage PC builder made for an e-commerce course. Pick your components and watch the total cost change as you build.
 
@@ -146,7 +146,7 @@ A mix of familiar tools and things I'm still exploring.
 
 <div align="center">
 
-<img src="assets/activity-lunar-eclipse.svg" alt="GitHub activity: last 365 days of contributions and streaks" width="100%" />
+<img src="assets/activity-lunar-eclipse.svg" alt="GitHub activity: last 365 days of contributions and streaks" width="1000" />
 
 <sub>Updated automatically from GitHub every six hours · Public contribution calendar · [Refresh workflow](https://github.com/DhruvGadia/DhruvGadia/actions/workflows/refresh-activity.yml)</sub>
 
@@ -160,7 +160,7 @@ A mix of familiar tools and things I'm still exploring.
 
 Thanks for stopping by! If you have an interesting idea or just want to talk about tech or science, feel free to say hello.
 
-<a href="mailto:dhruvgadia123@gmail.com"><img src="assets/contact-black-ice.svg" alt="Let's connect — email dhruvgadia123@gmail.com" width="100%" /></a>
+<a href="mailto:dhruvgadia123@gmail.com"><img src="assets/contact-black-ice-full-bleed.svg" alt="Let's connect — email dhruvgadia123@gmail.com" width="1000" /></a>
 
 [dhruvgadia123@gmail.com](mailto:dhruvgadia123@gmail.com) · [Explore my repositories](https://github.com/DhruvGadia?tab=repositories)
 
