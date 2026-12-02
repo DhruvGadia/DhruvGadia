@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/profile-hero-black-ice-geometric-name.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="1000" />
+<img src="assets/profile-hero-black-ice-geometric-name-space-mono.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="1000" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=70CFFF&center=true&vCenter=true&width=1000&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" width="1000" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=19&duration=3300&pause=1200&color=70CFFF&center=true&vCenter=true&width=1000&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" width="1000" />
 
 </div>
 
@@ -17,7 +17,7 @@ I'm also curious about biology and biotechnology, and how computing can help us 
 When I'm not coding, you'll probably find me at the gym, watching a film, listening to music or playing games. I also love CGI, history, space exploration and learning about living things.
 
 <div align="center">
-<img src="assets/curiosity-constellation-black-ice-canvas-blend.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="1000" />
+<img src="assets/curiosity-constellation-black-ice-canvas-blend-space-mono.svg" alt="Animated constellation connecting AI, full-stack development, graph systems, bioinformatics, games and space" width="1000" />
 </div>
 
 <details>
@@ -43,7 +43,7 @@ Can knowledge graphs help AI give more reliable answers? In this team research p
 
 ### [SakuraDays](https://github.com/DhruvGadia/SakuraDays#readme)
 
-<a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays-editorial-canvas-blend.svg" alt="Illustrated Japanese street with drifting sakura petals and HANA Café; not a screenshot" width="1000" /></a>
+<a href="https://github.com/DhruvGadia/SakuraDays"><img src="assets/project-sakuradays-editorial-canvas-blend-space-mono.svg" alt="Illustrated Japanese street with drifting sakura petals and HANA Café; not a screenshot" width="1000" /></a>
 
 A cozy, anime-inspired game I'm developing. Wander through a Japanese neighborhood, meet Aoi and help out at a café.
 
@@ -160,7 +160,7 @@ A mix of familiar tools and things I'm still exploring.
 
 Thanks for stopping by! If you have an interesting idea or just want to talk about tech or science, feel free to say hello.
 
-<a href="mailto:dhruvgadia123@gmail.com"><img src="assets/contact-black-ice-canvas-blend.svg" alt="Let's connect — email dhruvgadia123@gmail.com" width="1000" /></a>
+<a href="mailto:dhruvgadia123@gmail.com"><img src="assets/contact-black-ice-canvas-blend-space-mono.svg" alt="Let's connect — email dhruvgadia123@gmail.com" width="1000" /></a>
 
 [dhruvgadia123@gmail.com](mailto:dhruvgadia123@gmail.com) · [Explore my repositories](https://github.com/DhruvGadia?tab=repositories)
 
