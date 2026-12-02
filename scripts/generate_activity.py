@@ -167,7 +167,7 @@ def render(values):
 <title id="title">GitHub activity — last 365 days</title><desc id="desc">{description}</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#050608"/><stop offset=".55" stop-color="#101216"/><stop offset="1" stop-color="#07090c"/></linearGradient></defs>
 <style>@keyframes pulse{{0%,100%{{opacity:.4}}50%{{opacity:1}}}}.signal{{animation:pulse 4s ease-in-out infinite}}@media(prefers-reduced-motion:reduce){{.signal{{animation:none}}}}</style>
-<rect width="1000" height="310" rx="18" fill="url(#bg)"/><rect x=".5" y=".5" width="999" height="309" rx="18" stroke="#28495d" fill="none"/>
+<rect width="1000" height="310" fill="url(#bg)"/>
 <g font-family="Inter,Arial,sans-serif"><text x="38" y="37" fill="#f1f5f9" font-size="22" font-weight="600">GitHub activity</text><text x="962" y="36" fill="#91ccf2" font-size="13" text-anchor="end">Last 365 days · UTC</text>
 <path d="M38 52H962M352 68V120M685 68V120M38 130H962" stroke="#28495d" stroke-opacity=".65"/>
 {labels}{''.join(months)}{''.join(tiles)}
