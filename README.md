@@ -2,13 +2,13 @@
 
 <img src="assets/profile-hero-black-ice-pulsing-period.svg" alt="Animated profile banner for Dhruv Gadia: computer engineering, AI and bioinformatics with orbiting stars and a DNA helix" width="1000" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=70CFFF&center=true&vCenter=true&width=1000&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;CGI+%26+Games;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · CGI and games · Always learning, always building" width="1000" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3300&pause=1200&color=70CFFF&center=true&vCenter=true&width=1000&height=54&lines=Software+Development+%26+AI%2FML;Exploring+Biotech+%26+Bioinformatics;Unreal+Engine+%26+Blender;Always+learning.+Always+building." alt="Software development and AI/ML · Exploring biotech and bioinformatics · Unreal Engine and Blender · Always learning, always building" width="1000" />
 
 </div>
 
 ### Hey, I'm Dhruv! 👋
 
-I'm a second-year Computer Engineering student at MPSTME, NMIMS. I love learning by building things, whether that's an AI experiment, a website or a little world in a game engine.
+I'm a second-year Computer Engineering student at MPSTME, NMIMS. I love learning by building things, whether that's an AI experiment, a website or a little world in Unreal Engine. I'm currently exploring game development, CGI and 3D environment creation using Unreal Engine and Blender.
 
 I'm also curious about biology and biotechnology, and how computing can help us understand them. I'm still learning, and that's part of the fun.
 
