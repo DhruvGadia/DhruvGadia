@@ -31,6 +31,18 @@ Gaming platforms and communities: PlayStation, Xbox, Riot Games, Steam, Epic Gam
 
 A few projects I've enjoyed working on. Feel free to explore!
 
+### [ControlAware-GeneML](https://github.com/DhruvGadia/ControlAware-GeneML)
+
+<a href="https://github.com/DhruvGadia/ControlAware-GeneML"><img src="assets/project-controlaware-geneml-wide-canvas-blend.svg" alt="Animated DNA strands, two illustrative gene-expression matrices and a selected gene panel in molecular teal and icy cyan" width="1000" /></a>
+
+Can a gene signature remain robust across different biological reference groups? An independent computational genomics project exploring control-aware feature selection and explainable machine learning.
+
+<sub>100 passing software tests · 2.91× speedup in a synthetic benchmark · Biological validation not performed.</sub>
+
+<sub>Python · NumPy · Pandas · Numerical optimization</sub>
+
+---
+
 ### [GraphRAG Research](https://github.com/DhruvGadia/Graph-RAG)
 
 <a href="https://github.com/DhruvGadia/Graph-RAG"><img src="assets/project-graphrag-wide-canvas-blend.svg" alt="Layered research-paper illustration with an animated knowledge graph" width="1000" /></a>
