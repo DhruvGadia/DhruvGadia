@@ -77,9 +77,9 @@ A team project for SIH 2026 that helps make sense of connected evidence. Explore
 
 ---
 
-### [FujiStudy](https://github.com/DhruvGadia/jlpt)
+### [FujiStudy](https://github.com/DhruvGadia/jlpt-FujiStudy)
 
-<a href="https://github.com/DhruvGadia/jlpt"><img src="assets/project-fujistudy-wide-canvas-blend.svg" alt="Animated moonlit Mount Fuji, torii gate, drifting clouds and Japanese kana study page" width="1000" /></a>
+<a href="https://github.com/DhruvGadia/jlpt-FujiStudy"><img src="assets/project-fujistudy-wide-canvas-blend.svg" alt="Animated moonlit Mount Fuji, torii gate, drifting clouds and Japanese kana study page" width="1000" /></a>
 
 A JLPT N5 study website I built for myself to learn Japanese alongside engineering, with adaptive scheduling, kana practice, vocabulary, grammar, quizzes and local progress tracking.
 
@@ -87,7 +87,7 @@ A JLPT N5 study website I built for myself to learn Japanese alongside engineeri
 
 <sub>HTML · CSS · JavaScript · GitHub Pages</sub>
 
-[Live demo](https://dhruvgadia.github.io/jlpt/)
+[Live demo](https://dhruvgadia.github.io/jlpt-FujiStudy/)
 
 ---
 
