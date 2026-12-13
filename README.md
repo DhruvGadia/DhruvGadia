@@ -77,6 +77,20 @@ A team project for SIH 2026 that helps make sense of connected evidence. Explore
 
 ---
 
+### [FujiStudy](https://github.com/DhruvGadia/jlpt)
+
+<a href="https://github.com/DhruvGadia/jlpt"><img src="assets/project-fujistudy-wide-canvas-blend.svg" alt="Animated moonlit Mount Fuji, torii gate, drifting clouds and Japanese kana study page" width="1000" /></a>
+
+A JLPT N5 study website I built for myself to learn Japanese alongside engineering, with adaptive scheduling, kana practice, vocabulary, grammar, quizzes and local progress tracking.
+
+<sub>Mobile-friendly study planner · Local progress saving · JSON backups</sub>
+
+<sub>HTML · CSS · JavaScript · GitHub Pages</sub>
+
+[Live demo](https://dhruvgadia.github.io/jlpt/)
+
+---
+
 ### [Social Conclave](https://github.com/DhruvGadia/social-conclave-prototype)
 
 <a href="https://github.com/DhruvGadia/social-conclave-prototype"><img src="assets/project-social-conclave-wide-canvas-blend.svg" alt="Minimal blue illustration of gently moving overlapping speech bubbles" width="1000" /></a>
